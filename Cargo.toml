@@ -2,6 +2,7 @@
 name = "mpsc-log"
 version = "0.1.0"
 edition = "2024"
+publish = false
 description = "For when your agents need to log to a single file"
 license = "ISC"
 repository = "https://github.com/leynos/mpsc-log"
