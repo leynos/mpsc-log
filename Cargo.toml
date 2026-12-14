@@ -6,7 +6,6 @@ publish = false
 description = "For when your agents need to log to a single file"
 license = "ISC"
 repository = "https://github.com/leynos/mpsc-log"
-homepage = "https://github.com/leynos/mpsc-log"
 readme = "README.md"
 keywords = ["logging", "cli"]
 categories = []
