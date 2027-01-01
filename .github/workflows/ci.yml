@@ -36,7 +36,7 @@ jobs:
       - name: Format
         run: make check-fmt
       - name: Markdown lint
-        uses: DavidAnson/markdownlint-cli2-action@be0d5f2f1eea9d35d0b41a9e8ab7208968b09cf5
+        uses: DavidAnson/markdownlint-cli2-action@411df41c97c6d7f8936bbdd3dd4704d0bb61105c
         with:
           globs: '**/*.md'
       - name: Setup uv
