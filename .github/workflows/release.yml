@@ -46,7 +46,7 @@ jobs:
           persist-credentials: false
       # No toolchain input: setup-rust installs the nightly that
       # rust-toolchain.toml pins, and cross builds with it.
-      - uses: leynos/shared-actions/.github/actions/setup-rust@e4193921e37f79a246609f55f0c8eff17a81c23f
+      - uses: leynos/shared-actions/.github/actions/setup-rust@1b303411d7a667fb0e0054bdc97cb19a9ccc15da
       - name: Cache cross binary
         id: cache-cross
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
